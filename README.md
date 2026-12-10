@@ -1,4 +1,4 @@
-# 实战篇Redis
+# 心飞点评
 后端：http://localhost:8081/shop-type/list
 先启动nginx
 前端：http://localhost:8080
@@ -46,7 +46,7 @@
 
 ## 1、短信登录
 
-### 1.1、导入黑马点评项目
+### 1.1、导入心飞点评项目
 
 #### 1.1.1 、导入SQL
 

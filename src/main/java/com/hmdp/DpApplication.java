@@ -6,7 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 /**
  * @author Administrator
- * 黑马点评
+ * 心飞点评
  */
 @MapperScan("com.hmdp.mapper")
 @SpringBootApplication
