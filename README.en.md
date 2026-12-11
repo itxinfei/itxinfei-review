@@ -1,4 +1,4 @@
-# Heima Dianping — Redis in practice (hm-dianping)
+# Itxinfei Review — Redis in practice (itxinfei-review)
 
 [中文](README.md) · English
 
