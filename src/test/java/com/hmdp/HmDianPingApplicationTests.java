@@ -1,4 +1,4 @@
-package com.hmdp;
+package com.itxinfei.review;
 
 import org.springframework.boot.test.context.SpringBootTest;
 

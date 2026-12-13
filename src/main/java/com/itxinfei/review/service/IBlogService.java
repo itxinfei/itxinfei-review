@@ -1,0 +1,16 @@
+package com.itxinfei.review.service;
+
+import com.itxinfei.review.entity.Blog;
+import com.baomidou.mybatisplus.spring.service.IService;
+
+/**
+ * <p>
+ *  服务类
+ * </p>
+ *
+ * @author 虎哥
+ * @since 2021-12-22
+ */
+public interface IBlogService extends IService<Blog> {
+
+}
