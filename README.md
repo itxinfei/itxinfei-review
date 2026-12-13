@@ -1,4 +1,6 @@
 # 心飞点评
+
+> 官网：<https://itxinfei-review.pages.dev/> ｜ 仓库：<https://gitee.com/itxinfei/itxinfei-review> · <https://github.com/itxinfei/itxinfei-review>
 后端：http://localhost:8081/shop-type/list
 先启动nginx
 前端：http://localhost:8080

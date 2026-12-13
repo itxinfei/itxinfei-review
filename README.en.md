@@ -1,5 +1,7 @@
 # Itxinfei Review — Redis in practice (itxinfei-review)
 
+> Website: <https://itxinfei-review.pages.dev/> | Repository: <https://github.com/itxinfei/itxinfei-review>
+
 [中文](README.md) · English
 
 A local-services review app used as the vehicle for a Redis practice course. The Chinese README is the full course text (3,800+ lines, twelve chapters); this page is the project-level summary.
