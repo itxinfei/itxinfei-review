@@ -34,3 +34,6 @@ build/
 
 # 大文件仅保留本地
 /nginx-1.18.0.zip
+
+!/docs/demo/
+!/docs/.nojekyll
