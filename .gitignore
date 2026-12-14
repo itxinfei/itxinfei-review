@@ -37,3 +37,7 @@ build/
 
 !/docs/demo/
 !/docs/.nojekyll
+
+# 课程资料与本地运行时（2026-12-14 移出仓库，仅保留本地归档）
+/nginx-1.18.0/
+/Redis实战篇.assets/
