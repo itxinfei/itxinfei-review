@@ -25,3 +25,9 @@ mybatis-plus:
 logging:
   level:
     com.itxinfei.review: debug
+
+# 图片上传目录。默认相对应用工作目录，开箱即可用；
+# 生产环境可改为绝对路径或挂载卷，应用会同时通过 /imgs/** 对外提供访问。
+review:
+  upload:
+    image-dir: ./uploads/imgs

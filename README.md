@@ -39,10 +39,16 @@
 3. `mvn spring-boot:run`，服务地址 <http://localhost:8081>
 4. 演示前端是 `docs/demo/` 下的静态页，浏览器直接打开，无需 npm 构建
 
+## 图片上传
+
+上传目录不再写死本机路径，由配置项 `review.upload.image-dir` 控制，默认 `./uploads/imgs`（相对应用工作目录，启动时自动创建，已在 `.gitignore` 中排除）。
+
+应用同时注册了 `/imgs/**` 静态映射指向该目录，上传后的图片可直接通过 `http://localhost:8081/imgs/blogs/...` 访问，不再依赖外部 nginx。生产环境把该配置指到挂载卷即可。
+
 ## 已知问题
 
-- `SystemConstants.IMAGE_UPLOAD_DIR` 仍是旧课程环境的硬编码路径（`E:\code\idea-workspace\hm-dianping\...`），换机器必须改成实际的图片目录，否则上传接口会报错。
 - 仓库未附带前端工程，演示页为静态 mock；真实前端需另行对接接口。
+- 默认端口 `8081` 与货柜管理后台前端的 Vite 开发端口相同，同时启动时需改其中一个。
 
 ## 说明
 

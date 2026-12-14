@@ -41,3 +41,6 @@ build/
 # 课程资料与本地运行时（2026-12-14 移出仓库，仅保留本地归档）
 /nginx-1.18.0/
 /Redis实战篇.assets/
+
+# 本地上传的图片（默认 review.upload.image-dir=./uploads/imgs）
+/uploads/

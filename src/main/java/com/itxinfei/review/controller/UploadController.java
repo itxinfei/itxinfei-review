@@ -3,8 +3,8 @@ package com.itxinfei.review.controller;
 import cn.hutool.core.io.FileUtil;
 import cn.hutool.core.util.StrUtil;
 import com.itxinfei.review.dto.Result;
-import com.itxinfei.review.utils.SystemConstants;
 import lombok.extern.slf4j.Slf4j;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
 
@@ -20,6 +20,13 @@ import java.util.UUID;
 @RequestMapping("upload")
 public class UploadController {
 
+    /**
+     * 图片上传根目录，由 review.upload.image-dir 配置（默认 ./uploads/imgs），
+     * 不再写死本机绝对路径；与 MvcConfig 的 /imgs/** 静态映射指向同一目录。
+     */
+    @Value("${review.upload.image-dir:./uploads/imgs}")
+    private String imageUploadDir;
+
     @PostMapping("blog")
     public Result uploadImage(@RequestParam("file") MultipartFile image) {
         try {
@@ -27,8 +34,10 @@ public class UploadController {
             String originalFilename = image.getOriginalFilename();
             // 生成新文件名
             String fileName = createNewFileName(originalFilename);
-            // 保存文件
-            image.transferTo(new File(SystemConstants.IMAGE_UPLOAD_DIR, fileName));
+            // 保存文件（父目录不存在时先建）
+            File target = new File(imageUploadDir, fileName);
+            FileUtil.mkParentDirs(target);
+            image.transferTo(target);
             // 返回结果
             log.debug("文件上传成功，{}", fileName);
             return Result.ok(fileName);
@@ -39,7 +48,7 @@ public class UploadController {
 
     @GetMapping("/blog/delete")
     public Result deleteBlogImg(@RequestParam("name") String filename) {
-        File file = new File(SystemConstants.IMAGE_UPLOAD_DIR, filename);
+        File file = new File(imageUploadDir, filename);
         if (file.isDirectory()) {
             return Result.fail("错误的文件名称");
         }
@@ -56,7 +65,7 @@ public class UploadController {
         int d1 = hash & 0xF;
         int d2 = (hash >> 4) & 0xF;
         // 判断目录是否存在
-        File dir = new File(SystemConstants.IMAGE_UPLOAD_DIR, StrUtil.format("/blogs/{}/{}", d1, d2));
+        File dir = new File(imageUploadDir, StrUtil.format("/blogs/{}/{}", d1, d2));
         if (!dir.exists()) {
             dir.mkdirs();
         }
