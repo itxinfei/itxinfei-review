@@ -36,6 +36,7 @@ public class MvcConfig implements WebMvcConfigurer {
                         "/voucher/**",
                         "/shop-type/**",
                         "/upload/**",
+                        "/imgs/**",
                         "/blog/hot",
                         "/user/code",
                         "/user/login"
@@ -50,6 +51,10 @@ public class MvcConfig implements WebMvcConfigurer {
     @Override
     public void addResourceHandlers(ResourceHandlerRegistry registry) {
         String location = Paths.get(imageUploadDir).toAbsolutePath().normalize().toUri().toString();
+        // 目录尚不存在时 toUri() 不会补结尾斜杠，Spring 要求资源位置以 / 结尾，否则解析不到文件
+        if (!location.endsWith("/")) {
+            location = location + "/";
+        }
         registry.addResourceHandler("/imgs/**").addResourceLocations(location);
     }
 }

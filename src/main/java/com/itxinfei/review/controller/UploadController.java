@@ -10,6 +10,9 @@ import org.springframework.web.multipart.MultipartFile;
 
 import java.io.File;
 import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
 import java.util.UUID;
 
 /**
@@ -37,7 +40,8 @@ public class UploadController {
             // 保存文件（父目录不存在时先建）
             File target = new File(imageUploadDir, fileName);
             FileUtil.mkParentDirs(target);
-            image.transferTo(target);
+            // 必须传绝对路径：MultipartFile#transferTo 对相对路径会写到容器临时目录
+            image.transferTo(target.getAbsoluteFile());
             // 返回结果
             log.debug("文件上传成功，{}", fileName);
             return Result.ok(fileName);
@@ -48,11 +52,17 @@ public class UploadController {
 
     @GetMapping("/blog/delete")
     public Result deleteBlogImg(@RequestParam("name") String filename) {
-        File file = new File(imageUploadDir, filename);
-        if (file.isDirectory()) {
+        // 只允许删除上传目录内的文件：name 来自请求参数，必须挡住 ../ 与绝对路径
+        Path root = Paths.get(imageUploadDir).toAbsolutePath().normalize();
+        String relative = filename.replace('\\', '/');
+        if (relative.startsWith("/")) {
+            relative = relative.substring(1);
+        }
+        Path target = root.resolve(relative).normalize();
+        if (relative.isEmpty() || !target.startsWith(root) || Files.isDirectory(target)) {
             return Result.fail("错误的文件名称");
         }
-        FileUtil.del(file);
+        FileUtil.del(target.toFile());
         return Result.ok();
     }
 
