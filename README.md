@@ -75,6 +75,34 @@
 
 应用同时注册了 `/imgs/**` 静态映射指向该目录，上传后的图片可直接通过 `http://localhost:8081/imgs/blogs/...` 访问，不再依赖外部 nginx。生产环境把该配置指到挂载卷即可。
 
+## 界面截图
+
+> 以下为仓库自带在线演示站（`docs/demo/`，静态演示数据，不对接真实后端）的真实运行截图，2026-12-15 用 Chrome 实拍，未做修饰。
+
+<div align="center">
+<img src="docs/screenshots/demo-admin-01.png" alt="运营后台 · 工作台" width="100%">
+</div>
+
+<p align="center"><sub>运营后台 · 工作台</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/demo-admin-02.png" alt="运营后台 · 商户列表" width="100%">
+</div>
+
+<p align="center"><sub>运营后台 · 商户列表</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/demo-merchant-01.png" alt="商户后台 · 门店概览" width="100%">
+</div>
+
+<p align="center"><sub>商户后台 · 门店概览</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/demo-merchant-02.png" alt="商户后台 · 评价与回复" width="100%">
+</div>
+
+<p align="center"><sub>商户后台 · 评价与回复</sub></p>
+
 ## 边界与限制
 
 - **代码完成度有限**：当前真正跑通的 Redis 链路只有「短信验证码 + token 共享会话」；缓存治理、优惠券秒杀、GEO 附近商户、点赞榜、签到、UV 统计等场景只有实体 / 表结构 / 空 ServiceImpl 骨架或设计说明，尚未写成可用逻辑，引用前请以源码为准。
