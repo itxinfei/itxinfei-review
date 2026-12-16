@@ -44,3 +44,5 @@ build/
 
 # 本地上传的图片（默认 review.upload.image-dir=./uploads/imgs）
 /uploads/
+# Cloudflare wrangler 本地部署缓存
+.wrangler/

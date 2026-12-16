@@ -99,6 +99,8 @@
 
 <div align="center">
 <img src="docs/screenshots/demo-merchant-02.png" alt="商户后台 · 评价与回复" width="100%">
+
+<p align="center"><sub>以上截图取自在线演示环境（全假数据，非生产实例）</sub></p>
 </div>
 
 <p align="center"><sub>商户后台 · 评价与回复</sub></p>
