@@ -36,6 +36,7 @@ import static com.itxinfei.review.utils.SystemConstants.USER_NICK_NAME_PREFIX;
 @Slf4j
 @Service
 public class UserServiceImpl extends ServiceImpl<UserMapper, User> implements IUserService {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(UserServiceImpl.class);
 
     @Resource
     StringRedisTemplate stringRedisTemplate;
@@ -85,7 +86,7 @@ public class UserServiceImpl extends ServiceImpl<UserMapper, User> implements IU
         }
         // 4.一致，根据手机号查询用户 select * from tb_user where phone = ?
         User user = query().eq("phone", phone).one();
-        System.out.println(user);
+        log.info("{}", user);
         // 5.判断用户是否存在
         if (user == null) {
             // 6.不存在，创建新用户并保存
