@@ -1,13 +1,50 @@
-# 心飞点评
+<p align="center"><img src="docs/brand/banner.png" alt="心飞点评 · ITXINFEI REVIEW" width="100%"/></p>
 
-<a href="https://gitee.com/itxinfei/itxinfei-review/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-review/badge/star.svg?theme=gvp" alt="star"></a>
-<a href="https://gitee.com/itxinfei/itxinfei-review/members"><img src="https://gitee.com/itxinfei/itxinfei-review/badge/fork.svg?theme=gvp" alt="fork"></a>
+<h1 align="center">心飞点评</h1>
 
-> **一句话定位**：心飞点评是一套商户点评与探店平台的教学型 Spring Boot 单体工程：数据模型与基础 CRUD 骨架完整，并已落地基于 Redis 的短信验证码登录与 token 共享会话；缓存治理、优惠券秒杀、地理检索、签到与排行榜等 Redis 场景在 README 中给出设计与学习路线，代码层保留对应模块骨架，供学习者继续补全。
+<p align="center">
+  <b>商户点评与探店平台教学型 Spring Boot 单体：运营后台 / 用户端 / 商户端三端，探店笔记、商户评价、商家回复与评分排行</b><br/>
+  Spring Boot 4.0.10 + JDK 25 + MyBatis-Plus + Redis，短信验证码登录与 token 共享会话已跑通，其余 Redis 场景保留学习骨架
+</p>
 
-- 官网：<https://itxinfei-review.pages.dev/>
-- 演示：管理端 <https://itxinfei-review.pages.dev/demo/admin/login.html> ｜ 客户端 <https://itxinfei-review.pages.dev/demo/app/login.html>（访问码 `itxinfei`，账号 `admin / 123456`，租户 `DEMO`）
-- 仓库：<https://gitee.com/itxinfei/itxinfei-review> · <https://github.com/itxinfei/itxinfei-review>
+<p align="center">
+  <b>GitHub Pages</b>　
+  <a href="https://itxinfei.github.io/itxinfei-review/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-review/demo/admin/"><b>🖥 运营后台演示</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-review/demo/app/"><b>📱 用户端演示</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-review/demo/merchant/"><b>💼 商户端演示</b></a>
+</p>
+
+<p align="center">
+  <b>Cloudflare</b>　
+  <a href="https://itxinfei-review.pages.dev/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-review.pages.dev/demo/admin/"><b>🖥 运营后台演示</b></a> ·
+  <a href="https://itxinfei-review.pages.dev/demo/app/"><b>📱 用户端演示</b></a> ·
+  <a href="https://itxinfei-review.pages.dev/demo/merchant/"><b>💼 商户端演示</b></a>
+</p>
+
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-review" target="_blank">Gitee</a> ·
+  <a href="https://github.com/itxinfei/itxinfei-review" target="_blank">GitHub</a> ·
+  <a href="https://gitee.com/itxinfei/itxinfei-review/releases">版本发布</a>
+</p>
+
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-review/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-review/badge/star.svg?theme=gvp" alt="star"></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-review/members"><img src="https://gitee.com/itxinfei/itxinfei-review/badge/fork.svg?theme=gvp" alt="fork"></a>
+</p>
+
+<p align="center">
+  <img src="docs/badges/jdk.svg" alt="Java 25"/>
+  <img src="docs/badges/spring-boot.svg" alt="Spring Boot 4.0.10"/>
+  <img src="docs/badges/license.svg" alt="License Apache-2.0"/>
+</p>
+
+<p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
+
+<p align="center"><sub>演示站为静态 mock 数据，不对接真实后端；入口访问码 <code>itxinfei</code>（Cloudflare 与 GitHub Pages 一致），演示账号 <code>admin / 123456</code>（租户 <code>DEMO</code>）已预填，各端登录页直接点「登录」即可。完整后端需按「本地启动」部署。GitHub Pages 为备用镜像。</sub></p>
+
+---
 
 ## 60 秒看懂：痛点 → 系统怎么解
 
