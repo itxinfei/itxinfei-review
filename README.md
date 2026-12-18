@@ -164,3 +164,10 @@
 课程原文笔记（3783 行、117 张配图）与 Windows 版 nginx 运行目录已移出本仓库，不再随仓库分发。需要查阅原教程，见本地归档 `D:\MyCode\_archive-removed-20261214\review-course-notes-20261214\`。
 
 ![公众号](docs/心飞为你飞.jpg)
+
+## 商业交付方案
+
+本仓源码以 Apache-2.0 协议开源，可自由修改与商用，不收授权费。若需要在此基础上部署上线、按你的业务改造，或由我方承担交付，请先看方案：
+
+- [在线查看方案](docs/paid/商业交付方案-review.md)　|　[下载 Word 版](docs/paid/商业交付方案-review.docx)
+- 咨询与报价：itxinfei@gmail.com
