@@ -1,7 +1,7 @@
 package com.itxinfei.review.utils;
 
 /**
- * @author 虎哥
+ * @author itxinfei
  */
 public abstract class RegexPatterns {
     /**

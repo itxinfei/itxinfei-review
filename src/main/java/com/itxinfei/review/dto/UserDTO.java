@@ -3,7 +3,7 @@ package com.itxinfei.review.dto;
 import lombok.Data;
 
 /**
- * @author Administrator
+ * @author itxinfei
  */
 @Data
 public class UserDTO {

@@ -31,7 +31,7 @@ import static com.itxinfei.review.utils.SystemConstants.USER_NICK_NAME_PREFIX;
  * 服务实现类
  * </p>
  *
- * @author Administrator
+ * @author itxinfei
  */
 @Slf4j
 @Service

@@ -17,7 +17,7 @@ import jakarta.servlet.http.HttpSession;
 /**
  * 前端控制器
  *
- * @author Administrator
+ * @author itxinfei
  */
 @RestController
 @RequestMapping("/user")

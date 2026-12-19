@@ -12,7 +12,7 @@ import jakarta.servlet.http.HttpSession;
  * 服务类
  * </p>
  *
- * @author Administrator
+ * @author itxinfei
  */
 public interface IUserService extends IService<User> {
 

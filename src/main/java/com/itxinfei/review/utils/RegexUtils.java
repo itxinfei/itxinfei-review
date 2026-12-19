@@ -3,7 +3,7 @@ package com.itxinfei.review.utils;
 import cn.hutool.core.util.StrUtil;
 
 /**
- * @author 虎哥
+ * @author itxinfei
  */
 public class RegexUtils {
     /**

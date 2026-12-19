@@ -5,7 +5,7 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 /**
- * @author Administrator
+ * @author itxinfei
  * 心飞点评
  */
 @MapperScan("com.itxinfei.review.mapper")

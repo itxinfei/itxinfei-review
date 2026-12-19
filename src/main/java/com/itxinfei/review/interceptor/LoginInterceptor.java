@@ -12,7 +12,7 @@ import jakarta.servlet.http.HttpSession;
 
 
 /**
- * @author Administrator
+ * @author itxinfei
  */
 @Slf4j
 public class LoginInterceptor implements HandlerInterceptor {
