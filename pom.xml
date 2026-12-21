@@ -11,7 +11,7 @@
 
     <groupId>com.itxinfei.review</groupId>
     <artifactId>itxinfei-review</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+    <version>0.0.1</version>
     <name>itxinfei-review</name>
     <description>心飞点评：探店笔记、商户缓存、优惠券秒杀与关注流</description>
 
