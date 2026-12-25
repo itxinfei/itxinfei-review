@@ -9,10 +9,10 @@
 
 <p align="center">
   <b>GitHub Pages</b>　
-  <a href="https://itxinfei.github.io/itxinfei-review/"><b>🌐 官网</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-review/demo/admin/"><b>🖥️ 运营后台</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-review/demo/app/"><b>📱 用户端</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-review/demo/merchant/"><b>💼 商户端</b></a>
+  <a href="https://itxinfei-review.pages.dev/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-review.pages.dev/demo/admin/"><b>🖥️ 运营后台</b></a> ·
+  <a href="https://itxinfei-review.pages.dev/demo/app/"><b>📱 用户端</b></a> ·
+  <a href="https://itxinfei-review.pages.dev/demo/merchant/"><b>💼 商户端</b></a>
 </p>
 
 <p align="center">
@@ -103,9 +103,9 @@
 
 在线静态演示（访问码 `itxinfei`，`admin / 123456`）：
 
-- [运营后台（GitHub Pages）](https://itxinfei.github.io/itxinfei-review/demo/admin/) · [Cloudflare 镜像](https://itxinfei-review.pages.dev/demo/admin/)
-- [用户端（GitHub Pages）](https://itxinfei.github.io/itxinfei-review/demo/app/) · [Cloudflare 镜像](https://itxinfei-review.pages.dev/demo/app/)
-- [商户端（GitHub Pages）](https://itxinfei.github.io/itxinfei-review/demo/merchant/) · [Cloudflare 镜像](https://itxinfei-review.pages.dev/demo/merchant/)
+- [运营后台（GitHub Pages）](https://itxinfei-review.pages.dev/demo/admin/) · [Cloudflare 镜像](https://itxinfei-review.pages.dev/demo/admin/)
+- [用户端（GitHub Pages）](https://itxinfei-review.pages.dev/demo/app/) · [Cloudflare 镜像](https://itxinfei-review.pages.dev/demo/app/)
+- [商户端（GitHub Pages）](https://itxinfei-review.pages.dev/demo/merchant/) · [Cloudflare 镜像](https://itxinfei-review.pages.dev/demo/merchant/)
 
 > 在线演示为静态 mock，不连接真实后端、不读写数据库；完整功能以本地启动的 Spring Boot 服务为准。
 
@@ -172,11 +172,11 @@ mvn -f pom.xml -DskipTests spring-boot:run
 
 ### 3. 访问在线演示（无需本地环境）
 
-打开 [GitHub Pages 演示站](https://itxinfei.github.io/itxinfei-review/) 或 [Cloudflare 镜像](https://itxinfei-review.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / 123456` 查看运营后台、用户端与商户端的静态演示；在线页面不连接真实后端。
+打开 [GitHub Pages 演示站](https://itxinfei-review.pages.dev/) 或 [Cloudflare 镜像](https://itxinfei-review.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / 123456` 查看运营后台、用户端与商户端的静态演示；在线页面不连接真实后端。
 
 ## 文档与资源
 
-- [项目官网（GitHub Pages）](https://itxinfei.github.io/itxinfei-review/) · [Cloudflare 镜像](https://itxinfei-review.pages.dev/)
+- [项目官网（GitHub Pages）](https://itxinfei-review.pages.dev/) · [Cloudflare 镜像](https://itxinfei-review.pages.dev/)
 - [docs/demo/](docs/demo/)：admin / app / merchant 三端静态演示站源码。
 - [docs/screenshots/](docs/screenshots/)：界面截图；[docs/paid/](docs/paid/)：商业交付说明。
 - [README.en.md](README.en.md)：English README；[CHANGELOG.md](CHANGELOG.md)：版本变更。
@@ -225,7 +225,7 @@ mvn -f pom.xml -DskipTests spring-boot:run
 这些属于预留的学习扩展位：商户缓存当前直接查库，秒杀下单接口当前直接返回失败提示；表结构与实体（如 `SeckillVoucher`、`VoucherOrder`）已就绪，可按方案补全布隆过滤、逻辑过期、互斥锁、Lua 扣减与异步下单。
 
 **5. 在线演示怎么进？**
-访问 [GitHub Pages](https://itxinfei.github.io/itxinfei-review/) 或 [Cloudflare 镜像](https://itxinfei-review.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / 123456` 查看三端静态演示；在线页面不连接真实后端。
+访问 [GitHub Pages](https://itxinfei-review.pages.dev/) 或 [Cloudflare 镜像](https://itxinfei-review.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / 123456` 查看三端静态演示；在线页面不连接真实后端。
 
 **6. 如何编译验证后端？**
 在仓库根目录执行 `mvn -DskipTests compile`，2026-12-19 本机 JDK 25 环境验证 EXIT=0（Lombok 的 `Unsafe` 警告为无害提示）。
