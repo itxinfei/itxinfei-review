@@ -3,7 +3,7 @@ package com.itxinfei.review.utils;
 import com.itxinfei.review.dto.UserDTO;
 
 /**
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public class UserHolder {
 

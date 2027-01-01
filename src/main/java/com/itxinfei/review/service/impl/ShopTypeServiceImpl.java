@@ -10,7 +10,7 @@ import org.springframework.stereotype.Service;
  * <p>
  * 服务实现类
  * </p>
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Service
 public class ShopTypeServiceImpl extends ServiceImpl<ShopTypeMapper, ShopType> implements IShopTypeService {

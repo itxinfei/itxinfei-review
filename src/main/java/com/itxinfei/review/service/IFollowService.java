@@ -8,7 +8,7 @@ import com.baomidou.mybatisplus.spring.service.IService;
  *  服务类
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2021-12-22
  */
 public interface IFollowService extends IService<Follow> {

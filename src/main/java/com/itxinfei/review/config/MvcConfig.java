@@ -15,7 +15,7 @@ import java.nio.file.Paths;
 /**
  * 配置拦截器与静态资源映射
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Configuration
 public class MvcConfig implements WebMvcConfigurer {

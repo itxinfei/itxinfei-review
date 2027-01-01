@@ -11,7 +11,7 @@ import java.util.List;
  *  Mapper 接口
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2021-12-22
  */
 public interface VoucherMapper extends BaseMapper<Voucher> {
